@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import { Container, CtaBand, Eyebrow, PageHeader } from "@/components/ui";
 import { site } from "@/lib/site";
@@ -42,15 +41,15 @@ const experience = [
 const steps = [
   {
     title: "Intro call",
-    body: "A short conversation about what you're building, where you're stuck, and whether I'm the right fit.",
+    body: "A short conversation about what you're building, where you're stuck, and whether we're the right fit.",
   },
   {
     title: "Scope & plan",
-    body: "A clear written proposal: what I'll deliver, how we'll work together, and what it will cost.",
+    body: "A clear written proposal: what we'll deliver, how we'll work together, and what it will cost.",
   },
   {
     title: "Get to work",
-    body: "I join your repo, tools, and team rituals, and start shipping, with regular written updates along the way.",
+    body: "We join your repo, tools, and team rituals, and start shipping, with regular written updates along the way.",
   },
   {
     title: "Clean handoff",
@@ -63,39 +62,28 @@ export default function AboutPage() {
     <>
       <PageHeader
         eyebrow="About"
-        title={`Hi, I'm ${site.founder}.`}
-        intro={`I'm a senior full-stack engineer with 10+ years of experience at companies like Apple, Storable, and Bright MLS. Through ${site.name}, I help software teams ship features, modernize aging systems, and solve hard technical problems, working directly in your codebase.`}
+        title={`About ${site.name}.`}
+        intro={`${site.name} is led by ${site.founder}, a senior full-stack engineer with 10+ years of experience at companies like Apple, Storable, and Bright MLS. We help software teams ship features, modernize aging systems, and solve hard technical problems, working directly in your codebase.`}
       />
 
       <section>
         <Container className="py-16 sm:py-20">
-          <div className="grid gap-10 md:grid-cols-[14rem_1fr] md:gap-12">
-            <div className="relative h-fit w-48 md:w-full">
-              <div aria-hidden className="absolute -inset-3 rounded-3xl bg-gradient-to-br from-brand/30 to-transparent blur-xl" />
-              <Image
-                src="/luke-logan.jpg"
-                alt={`Headshot of ${site.founder}`}
-                width={352}
-                height={352}
-                priority
-                className="relative aspect-square w-full rounded-2xl border border-border object-cover"
-              />
-            </div>
+          <div>
             <div className="max-w-2xl space-y-5 text-lg leading-relaxed text-pretty">
               <p>
-                Most teams bring me in when the roadmap is bigger than the team, a project has
-                stalled, or an older system has become slow and risky to change. I&apos;ve worked
+                Most teams bring us in when the roadmap is bigger than the team, a project has
+                stalled, or an older system has become slow and risky to change. We&apos;ve worked
                 through those situations many times, at companies from global names to
                 fast-growing SaaS businesses.
               </p>
               <p className="text-muted">
-                My work covers the full stack: React and Next.js interfaces, Node.js and GraphQL
+                Our work covers the full stack: React and Next.js interfaces, Node.js and GraphQL
                 APIs, authentication and SSO, AWS infrastructure, and the testing that keeps it all
-                reliable. I care most about code that works in production and that your team can
-                understand and maintain after I&apos;m gone.
+                reliable. We care most about code that works in production and that your team can
+                understand and maintain after we&apos;re gone.
               </p>
               <p className="text-muted">
-                As an independent engineer, you work with me directly. There&apos;s no account
+                You work directly with the engineers writing your code. There&apos;s no account
                 manager, no handoff to a junior team, and no rotating cast of contractors.
               </p>
               <p className="flex flex-wrap gap-x-6 gap-y-2 text-base">
@@ -108,7 +96,7 @@ export default function AboutPage() {
                   rel="noopener noreferrer"
                   className="font-medium text-accent hover:text-accent-hover"
                 >
-                  View my LinkedIn →
+                  View {site.founder.split(" ")[0]}&apos;s LinkedIn →
                 </a>
               </p>
             </div>
@@ -148,7 +136,7 @@ export default function AboutPage() {
         <Container className="py-20 sm:py-24">
           <Eyebrow>Process</Eyebrow>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">
-            What working with me looks like
+            What working with us looks like
           </h2>
           <ol className="mt-12 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
             {steps.map((s, i) => (

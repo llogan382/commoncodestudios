@@ -58,7 +58,7 @@ export function CtaBand() {
             </h2>
             <p className="mt-4 text-ink-muted">
               Whether you need another experienced engineer on your team, help delivering a project,
-              or someone to work through a difficult technical challenge, I&apos;d like to hear
+              or someone to work through a difficult technical challenge, we&apos;d like to hear
               about it.
             </p>
           </div>

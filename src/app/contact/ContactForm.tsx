@@ -15,7 +15,7 @@ export function ContactForm() {
     return (
       <div role="status" className="rounded-2xl border border-border bg-accent-soft p-8">
         <h2 className="text-lg font-semibold">Thanks, your message is on its way.</h2>
-        <p className="mt-2 text-muted">I&apos;ll get back to you within one business day.</p>
+        <p className="mt-2 text-muted">We&apos;ll get back to you within one business day.</p>
       </div>
     );
   }
@@ -51,7 +51,7 @@ export function ContactForm() {
         />
       </label>
       <label className="block text-sm font-medium">
-        How can I help?
+        How can we help?
         <textarea
           name="message"
           required
