@@ -5,7 +5,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Contract full-stack development, React & TypeScript, Node.js APIs, SaaS engineering, legacy modernization, and technical consulting.",
+    "Contract product and feature development, frontend engineering, backend APIs and integrations, modernization, and technical consulting.",
 };
 
 const engagements = [

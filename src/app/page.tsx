@@ -1,16 +1,15 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ButtonLink, Container, CtaBand, Eyebrow } from "@/components/ui";
-import { engagements, highlights, services, site } from "@/lib/site";
+import { engagements, highlights, services } from "@/lib/site";
 
 const approach = [
   {
     title: "Senior from day one",
-    body: "No ramp-up of a junior team or account managers in the middle. You work directly with the engineer writing the code.",
+    body: "No ramp-up of a junior team or account managers in the middle. You work directly with the engineers writing the code.",
   },
   {
     title: "Fits your team",
-    body: "I work inside your repo, your tools, and your process, and leave the code better documented than I found it.",
+    body: "We work inside your repo, your tools, and your process, and leave the code better documented than we found it.",
   },
   {
     title: "Practical over clever",
@@ -22,7 +21,7 @@ const companies = ["Apple", "Storable", "Bright MLS", "Levvel"];
 
 const stats = [
   { value: "10+", label: "years building production software" },
-  { value: "16k", label: "users on a platform I rebuilt" },
+  { value: "16k", label: "users on a rebuilt platform" },
   { value: "24%", label: "fewer errors after relaunch" },
   { value: "<24h", label: "root-cause fixes shipped to production" },
 ];
@@ -34,18 +33,18 @@ export default function Home() {
       <section className="relative overflow-hidden bg-ink text-ink-foreground">
         <div aria-hidden className="bg-grid absolute inset-0" />
         <div aria-hidden className="glow absolute -top-40 -left-40 size-[36rem] rounded-full" />
-        <Container className="relative grid items-center gap-14 py-20 sm:py-28 lg:grid-cols-[1fr_20rem]">
+        <Container className="relative py-20 sm:py-28">
           <div>
             <p className="rise inline-flex items-center gap-2 rounded-full border border-ink-border bg-white/5 px-3 py-1 text-sm text-ink-muted">
               <span aria-hidden className="size-2 rounded-full bg-brand" />
-              Hi, I&apos;m {site.founder.split(" ")[0]}, an independent software engineer
+              An independent software engineering studio
             </p>
             <h1 className="rise rise-1 mt-6 max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-6xl">
               Senior-level engineering{" "}
               <span className="text-brand-light">when you need it.</span>
             </h1>
             <p className="rise rise-2 mt-6 max-w-2xl text-lg text-ink-muted text-pretty sm:text-xl">
-              I help SaaS companies ship features, improve existing systems, and tackle complex
+              We help SaaS companies ship features, improve existing systems, and tackle complex
               technical challenges, with hands-on senior support for teams that need extra capacity
               without adding a full-time hire.
             </p>
@@ -56,25 +55,6 @@ export default function Home() {
               <ButtonLink href="/services" variant="outline-dark">
                 View services
               </ButtonLink>
-            </div>
-          </div>
-
-          <div className="rise rise-2 relative mx-auto w-64 lg:w-full">
-            <div aria-hidden className="absolute -inset-3 rounded-3xl bg-gradient-to-br from-brand/40 to-transparent blur-xl" />
-            <Image
-              src="/luke-logan.jpg"
-              alt={`Headshot of ${site.founder}`}
-              width={352}
-              height={352}
-              priority
-              className="relative aspect-square w-full rounded-2xl border border-ink-border object-cover"
-            />
-            <div className="absolute -bottom-5 -left-4 rounded-xl border border-ink-border bg-ink-surface/95 px-4 py-3 shadow-xl backdrop-blur">
-              <p className="text-2xl font-semibold">10+ yrs</p>
-              <p className="text-xs text-ink-muted">full-stack experience</p>
-            </div>
-            <div className="absolute -top-4 -right-3 rounded-full border border-ink-border bg-ink-surface/95 px-3 py-1.5 text-xs text-ink-muted shadow-xl backdrop-blur">
-              {site.location} · ET
             </div>
           </div>
         </Container>
@@ -112,10 +92,10 @@ export default function Home() {
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-2xl">
               <Eyebrow>Services</Eyebrow>
-              <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">What I do</h2>
+              <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">What we do</h2>
               <p className="mt-4 text-muted">
                 From new SaaS features and frontend development to API integrations and technical
-                modernization, I bring hands-on experience building and improving real-world
+                modernization, we bring hands-on experience building and improving real-world
                 software.
               </p>
             </div>
@@ -176,7 +156,7 @@ export default function Home() {
             Selected work
           </h2>
           <p className="mt-4 max-w-2xl text-ink-muted">
-            A few examples of the results I&apos;ve helped teams deliver.
+            A few examples of the results we&apos;ve helped teams deliver.
           </p>
           <ul className="mt-12 grid gap-4 lg:grid-cols-3">
             {highlights.map((h) => (
@@ -197,16 +177,16 @@ export default function Home() {
             href="/about"
             className="mt-10 inline-block text-sm font-medium text-brand-light hover:text-ink-foreground"
           >
-            More about my background →
+            More about us →
           </Link>
         </Container>
       </section>
 
-      {/* How I work */}
+      {/* How we work */}
       <section>
         <Container className="py-20 sm:py-24">
           <Eyebrow>Approach</Eyebrow>
-          <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">How I work</h2>
+          <h2 className="mt-3 text-3xl font-semibold tracking-tight sm:text-4xl">How we work</h2>
           <div className="mt-12 grid gap-10 sm:grid-cols-3">
             {approach.map((a, i) => (
               <div key={a.title}>

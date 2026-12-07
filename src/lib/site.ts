@@ -73,7 +73,7 @@ export const services: Service[] = [
     summary:
       "Build new products, deliver features, and turn product ideas into reliable, production-ready software.",
     details: [
-      "Feature development",
+      "Ongoing feature development and backlog execution",
       "MVPs",
       "SaaS applications",
       "End-to-end implementation",
@@ -81,7 +81,7 @@ export const services: Service[] = [
     ],
   },
   {
-    title: "React & TypeScript development",
+    title: "Frontend Engineering",
     summary:
 "Create fast, intuitive, and maintainable web applications that deliver a great experience for users.",
     details: [
@@ -105,26 +105,8 @@ export const services: Service[] = [
     summary:
 "Improve existing systems, resolve technical challenges, and make confident engineering decisions without unnecessary rewrites.",
     details: [
-      "Multi-tenant architecture, billing, and permissions",
-      "MVPs built to grow rather than be rewritten",
-      "Pragmatic trade-offs between speed and quality",
-    ],
-  },
-  {
-    title: "Legacy system modernization",
-    summary:
-      "Incremental upgrades that reduce risk and keep the business running while the code improves.",
-    details: [
       "Framework and dependency upgrades",
-      "Untangling and testing critical code paths",
       "Step-by-step migrations instead of big-bang rewrites",
-    ],
-  },
-  {
-    title: "Technical consulting & architecture",
-    summary:
-      "A senior second opinion on the decisions that are expensive to get wrong.",
-    details: [
       "Architecture and code reviews",
       "Build-vs-buy and technology selection",
       "Roadmaps for paying down technical debt",
